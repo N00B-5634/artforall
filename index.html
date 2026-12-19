@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArtForAll — Share &amp; Protect Your Art</title>
+    <meta name="description" content="A modern social community for artists. Share illustrations, convert images to protected PNGs, and support creators directly." />
+    <meta property="og:title" content="ArtForAll — Share &amp; Protect Your Art" />
+    <meta property="og:description" content="A modern social community for artists with built-in AI-protection PNG tools and direct creator support." />
+  </head>
+  <body>
+    <noscript>
+      <style>
+        #root {
+          filter: blur(16px) grayscale(50%);
+          pointer-events: none;
+          user-select: none;
+        }
+        .noscript-backdrop {
+          position: fixed;
+          inset: 0;
+          width: 100vw;
+          height: 100vh;
+          background-color: rgba(15, 20, 25, 0.92);
+          backdrop-filter: blur(20px);
+          -webkit-backdrop-filter: blur(20px);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          z-index: 999999;
+          padding: 1.5rem;
+          box-sizing: border-box;
+          font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+        }
+        .noscript-card {
+          background-color: #ffffff;
+          color: #0f1419;
+          border-radius: 1.5rem;
+          padding: 2.25rem 2rem;
+          max-width: 420px;
+          width: 100%;
+          text-align: center;
+          box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .noscript-title {
+          font-size: 1.35rem;
+          font-weight: 800;
+          margin: 0 0 0.75rem 0;
+          color: #0f1419;
+        }
+        .noscript-body {
+          font-size: 0.9rem;
+          color: #536471;
+          line-height: 1.6;
+          margin: 0 0 1.25rem 0;
+        }
+        .noscript-note {
+          display: inline-block;
+          background-color: #f1f5f9;
+          color: #334155;
+          font-size: 0.75rem;
+          font-weight: 600;
+          padding: 0.4rem 0.9rem;
+          border-radius: 9999px;
+        }
+      </style>
+      <div class="noscript-backdrop">
+        <div class="noscript-card">
+          <h2 class="noscript-title">Hey Javascript is required here</h2>
+          <p class="noscript-body">
+            ArtForAll runs image protection and watermarking right on your device, so JavaScript needs to be turned on to browse and post. If you're on Tor Browser's Safest level, switch to Safer or Standard for this site.
+          </p>
+          <span class="noscript-note">Tor Safest Mode detected</span>
+        </div>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
